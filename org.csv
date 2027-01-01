@@ -1,16 +1,16 @@
 ,ORG,count
-0,CIA,1060
+0,CIA,1066
 1,KGB,204
-2,FBI,180
+2,FBI,181
 3,Allied,149
 4,NATO,125
-5,OSS,104
-6,Congress,104
-7,SIS,89
-8,the Intelligence Community,89
+5,Congress,104
+6,OSS,104
+7,the Intelligence Community,89
+8,SIS,89
 9,British Intelligence,87
 10,EU,83
 11,NSA,68
 12,Hamas,67
-13,MI6,64
+13,MI6,66
 14,SOE,64
